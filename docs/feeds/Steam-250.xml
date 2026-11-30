@@ -7,13 +7,27 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Fri, 27 Nov 2026 05:33:46 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 04:45:01 +0000</lastBuildDate>
     <item>
-      <title>Chinese-Style Exams</title>
-      <link>https://store.steampowered.com/app/5568320</link>
-      <description>&lt;img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5568320/d74f5e08bded95cd12624034243e07e14951cef9/header_292x136.jpg?t=1795530424" /&gt;</description>
-      <guid isPermaLink="false">https://store.steampowered.com/app/5568320</guid>
-      <pubDate>Fri, 27 Nov 2026 05:33:46 +0000</pubDate>
+      <title>Cat Me If You Can</title>
+      <link>https://store.steampowered.com/app/3170490</link>
+      <description>&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3170490/993bdda41a4d972429fec0c867e81192b6589d44/header_292x136.jpg?t=1788879670" /&gt;</description>
+      <guid isPermaLink="false">https://store.steampowered.com/app/3170490</guid>
+      <pubDate>Mon, 30 Nov 2026 04:45:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Rock and Found</title>
+      <link>https://store.steampowered.com/app/5203560</link>
+      <description>&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5203560/4bbbeb726fd8e6d5a4da73a6ec42e30318d77ccd/header_292x136.jpg?t=1794841147" /&gt;</description>
+      <guid isPermaLink="false">https://store.steampowered.com/app/5203560</guid>
+      <pubDate>Mon, 30 Nov 2026 04:45:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>lucky me</title>
+      <link>https://store.steampowered.com/app/5052710</link>
+      <description>&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5052710/d4716158fa20176c0281dfb592a3913529aebbb7/header_292x136.jpg?t=1795835683" /&gt;</description>
+      <guid isPermaLink="false">https://store.steampowered.com/app/5052710</guid>
+      <pubDate>Mon, 30 Nov 2026 04:45:01 +0000</pubDate>
     </item>
   </channel>
 </rss>
