@@ -7,13 +7,41 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Sun, 06 Dec 2026 04:30:38 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 08:10:53 +0000</lastBuildDate>
     <item>
-      <title>Magic Kingdom</title>
-      <link>https://store.steampowered.com/app/3700120</link>
-      <description>&lt;img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3700120/b89ffbba27b0d89b615f3620c437aa97256401f1/header_292x136.jpg?t=1796083265" /&gt;</description>
-      <guid isPermaLink="false">https://store.steampowered.com/app/3700120</guid>
-      <pubDate>Sun, 06 Dec 2026 04:30:38 +0000</pubDate>
+      <title>Deeper...</title>
+      <link>https://store.steampowered.com/app/5390670</link>
+      <description>&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5390670/61de00a6a19c8186b2651cc264cdc09416e314ba/header_292x136.jpg?t=1796607940" /&gt;</description>
+      <guid isPermaLink="false">https://store.steampowered.com/app/5390670</guid>
+      <pubDate>Wed, 09 Dec 2026 08:10:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>Checkmage!</title>
+      <link>https://store.steampowered.com/app/3613550</link>
+      <description>&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3613550/72047f2962254ef385b6f19950b66a6a778d0e75/header_292x136.jpg?t=1795051593" /&gt;</description>
+      <guid isPermaLink="false">https://store.steampowered.com/app/3613550</guid>
+      <pubDate>Wed, 09 Dec 2026 08:10:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>Oomi’s Nook</title>
+      <link>https://store.steampowered.com/app/4164330</link>
+      <description>&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4164330/acd2a8827ad6a38f732333524d683e797aaeb95e/header_292x136.jpg?t=1796716648" /&gt;</description>
+      <guid isPermaLink="false">https://store.steampowered.com/app/4164330</guid>
+      <pubDate>Wed, 09 Dec 2026 08:10:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>Survivor Town</title>
+      <link>https://store.steampowered.com/app/5547610</link>
+      <description>&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5547610/925f6ba7f18c61206ebae12e824c4e08bfa67720/header_292x136.jpg?t=1796030862" /&gt;</description>
+      <guid isPermaLink="false">https://store.steampowered.com/app/5547610</guid>
+      <pubDate>Wed, 09 Dec 2026 08:10:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>Muri: Wildwoods</title>
+      <link>https://store.steampowered.com/app/3284200</link>
+      <description>&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3284200/0e6265778c384c35c29de2f4464e4b114e9afc78/header_292x136.jpg?t=1796733537" /&gt;</description>
+      <guid isPermaLink="false">https://store.steampowered.com/app/3284200</guid>
+      <pubDate>Wed, 09 Dec 2026 08:10:53 +0000</pubDate>
     </item>
   </channel>
 </rss>
