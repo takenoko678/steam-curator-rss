@@ -7,41 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Wed, 09 Dec 2026 08:10:53 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 12:38:52 +0000</lastBuildDate>
     <item>
-      <title>Deeper...</title>
-      <link>https://store.steampowered.com/app/5390670</link>
-      <description>&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5390670/61de00a6a19c8186b2651cc264cdc09416e314ba/header_292x136.jpg?t=1796607940" /&gt;</description>
-      <guid isPermaLink="false">https://store.steampowered.com/app/5390670</guid>
-      <pubDate>Wed, 09 Dec 2026 08:10:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>Checkmage!</title>
-      <link>https://store.steampowered.com/app/3613550</link>
-      <description>&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3613550/72047f2962254ef385b6f19950b66a6a778d0e75/header_292x136.jpg?t=1795051593" /&gt;</description>
-      <guid isPermaLink="false">https://store.steampowered.com/app/3613550</guid>
-      <pubDate>Wed, 09 Dec 2026 08:10:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>Oomi’s Nook</title>
-      <link>https://store.steampowered.com/app/4164330</link>
-      <description>&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4164330/acd2a8827ad6a38f732333524d683e797aaeb95e/header_292x136.jpg?t=1796716648" /&gt;</description>
-      <guid isPermaLink="false">https://store.steampowered.com/app/4164330</guid>
-      <pubDate>Wed, 09 Dec 2026 08:10:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>Survivor Town</title>
-      <link>https://store.steampowered.com/app/5547610</link>
-      <description>&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5547610/925f6ba7f18c61206ebae12e824c4e08bfa67720/header_292x136.jpg?t=1796030862" /&gt;</description>
-      <guid isPermaLink="false">https://store.steampowered.com/app/5547610</guid>
-      <pubDate>Wed, 09 Dec 2026 08:10:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>Muri: Wildwoods</title>
-      <link>https://store.steampowered.com/app/3284200</link>
-      <description>&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3284200/0e6265778c384c35c29de2f4464e4b114e9afc78/header_292x136.jpg?t=1796733537" /&gt;</description>
-      <guid isPermaLink="false">https://store.steampowered.com/app/3284200</guid>
-      <pubDate>Wed, 09 Dec 2026 08:10:53 +0000</pubDate>
+      <title>NeeNee Deskpals</title>
+      <link>https://store.steampowered.com/app/3863740</link>
+      <description>&lt;img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3863740/0d0fc038b8e7a64539eb454dae3b91dbaa21a771/header_292x136.jpg?t=1793891956" /&gt;</description>
+      <guid isPermaLink="false">https://store.steampowered.com/app/3863740</guid>
+      <pubDate>Sat, 12 Dec 2026 12:38:52 +0000</pubDate>
     </item>
   </channel>
 </rss>
