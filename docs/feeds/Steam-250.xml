@@ -7,13 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Sat, 12 Dec 2026 12:38:52 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 10:28:32 +0000</lastBuildDate>
     <item>
-      <title>NeeNee Deskpals</title>
-      <link>https://store.steampowered.com/app/3863740</link>
-      <description>&lt;img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3863740/0d0fc038b8e7a64539eb454dae3b91dbaa21a771/header_292x136.jpg?t=1793891956" /&gt;</description>
-      <guid isPermaLink="false">https://store.steampowered.com/app/3863740</guid>
-      <pubDate>Sat, 12 Dec 2026 12:38:52 +0000</pubDate>
+      <title>A Wasteland Full of Cats</title>
+      <link>https://store.steampowered.com/app/5401810</link>
+      <description>&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5401810/c4f4202eafe6c07aec58c440a013115b991ace27/header_292x136.jpg?t=1796834718" /&gt;</description>
+      <guid isPermaLink="false">https://store.steampowered.com/app/5401810</guid>
+      <pubDate>Sun, 13 Dec 2026 10:28:32 +0000</pubDate>
     </item>
   </channel>
 </rss>
