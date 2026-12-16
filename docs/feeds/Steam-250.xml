@@ -7,20 +7,27 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Tue, 15 Dec 2026 17:14:41 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 10:25:13 +0000</lastBuildDate>
     <item>
-      <title>Garden Ink</title>
-      <link>https://store.steampowered.com/app/3421740</link>
-      <description>&lt;img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3421740/54577f44f8bd1bf93409ea90e970104724c314ae/header_292x136.jpg?t=1796973668" /&gt;</description>
-      <guid isPermaLink="false">https://store.steampowered.com/app/3421740</guid>
-      <pubDate>Tue, 15 Dec 2026 17:14:41 +0000</pubDate>
+      <title>Drunken Goddess Reflux</title>
+      <link>https://store.steampowered.com/app/4150720</link>
+      <description>&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/7d4ab50bd6073a912094cb2b17d0617415e002d3/header_292x136.jpg?t=1796777147" /&gt;</description>
+      <guid isPermaLink="false">https://store.steampowered.com/app/4150720</guid>
+      <pubDate>Wed, 16 Dec 2026 10:25:13 +0000</pubDate>
     </item>
     <item>
-      <title>Chuzzle 2</title>
-      <link>https://store.steampowered.com/app/4157840</link>
-      <description>&lt;img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4157840/d0586aec91caedb64ae8eab97a4c82d2e734fbcb/header_292x136.jpg?t=1797076468" /&gt;</description>
-      <guid isPermaLink="false">https://store.steampowered.com/app/4157840</guid>
-      <pubDate>Tue, 15 Dec 2026 17:14:41 +0000</pubDate>
+      <title>Who Do Voodoo</title>
+      <link>https://store.steampowered.com/app/3222130</link>
+      <description>&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3222130/5aa60c8248df69065285b1c338dc36fd9f6180b9/header_292x136.jpg?t=1794230467" /&gt;</description>
+      <guid isPermaLink="false">https://store.steampowered.com/app/3222130</guid>
+      <pubDate>Wed, 16 Dec 2026 10:25:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>Breeder Protocol</title>
+      <link>https://store.steampowered.com/app/5507200</link>
+      <description>&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5507200/555f9ede78a6d300877df671ab8513e06c201d05/header_292x136.jpg?t=1796925497" /&gt;</description>
+      <guid isPermaLink="false">https://store.steampowered.com/app/5507200</guid>
+      <pubDate>Wed, 16 Dec 2026 10:25:13 +0000</pubDate>
     </item>
   </channel>
 </rss>
