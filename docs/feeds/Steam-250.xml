@@ -7,13 +7,20 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Fri, 18 Dec 2026 02:54:45 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 02:33:47 +0000</lastBuildDate>
     <item>
-      <title>Coven of Thorns</title>
-      <link>https://store.steampowered.com/app/5417260</link>
-      <description>&lt;img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5417260/ee9a0cd91915490edb028545075d6daa9545f252/header_292x136.jpg?t=1797300986" /&gt;</description>
-      <guid isPermaLink="false">https://store.steampowered.com/app/5417260</guid>
-      <pubDate>Fri, 18 Dec 2026 02:54:45 +0000</pubDate>
+      <title>Gallows Tide</title>
+      <link>https://store.steampowered.com/app/5647020</link>
+      <description>&lt;img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5647020/046a00f424d33329e1b9c9ed8cc9c86857d9578e/header_292x136.jpg?t=1797300380" /&gt;</description>
+      <guid isPermaLink="false">https://store.steampowered.com/app/5647020</guid>
+      <pubDate>Sun, 20 Dec 2026 02:33:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>Tidy Bakery</title>
+      <link>https://store.steampowered.com/app/5322140</link>
+      <description>&lt;img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5322140/2aa64c4f5e97044606ad4d8f3d4dcb176473f3de/header_292x136.jpg?t=1797448897" /&gt;</description>
+      <guid isPermaLink="false">https://store.steampowered.com/app/5322140</guid>
+      <pubDate>Sun, 20 Dec 2026 02:33:47 +0000</pubDate>
     </item>
   </channel>
 </rss>
