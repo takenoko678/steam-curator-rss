@@ -7,27 +7,41 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Sun, 27 Dec 2026 03:01:25 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 03:36:05 +0000</lastBuildDate>
     <item>
-      <title>LOK Digital</title>
-      <link>https://store.steampowered.com/app/232430</link>
-      <description>&lt;img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2207440/7dda1309b4cb876ce577a4c3693bb9f7cb1eda50/header_292x136.jpg?t=1791415251" /&gt;</description>
-      <guid isPermaLink="false">https://store.steampowered.com/app/232430</guid>
-      <pubDate>Sun, 27 Dec 2026 03:01:25 +0000</pubDate>
+      <title>Little Problems: A Cozy Detective Game</title>
+      <link>https://store.steampowered.com/app/3061390</link>
+      <description>&lt;img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2653470/header_292x136.jpg?t=1794581601" /&gt;</description>
+      <guid isPermaLink="false">https://store.steampowered.com/app/3061390</guid>
+      <pubDate>Mon, 28 Dec 2026 03:36:05 +0000</pubDate>
     </item>
     <item>
-      <title>LOK Digital</title>
-      <link>https://store.steampowered.com/app/2207440</link>
-      <description>&lt;img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2207440/7dda1309b4cb876ce577a4c3693bb9f7cb1eda50/header_292x136.jpg?t=1791415251" /&gt;</description>
-      <guid isPermaLink="false">https://store.steampowered.com/app/2207440</guid>
-      <pubDate>Sun, 27 Dec 2026 03:01:25 +0000</pubDate>
+      <title>Little Problems: A Cozy Detective Game</title>
+      <link>https://store.steampowered.com/app/2653470</link>
+      <description>&lt;img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2653470/header_292x136.jpg?t=1794581601" /&gt;</description>
+      <guid isPermaLink="false">https://store.steampowered.com/app/2653470</guid>
+      <pubDate>Mon, 28 Dec 2026 03:36:05 +0000</pubDate>
     </item>
     <item>
       <title>Puyo Puyo™Tetris®</title>
-      <link>https://store.steampowered.com/app/1511780</link>
+      <link>https://store.steampowered.com/app/3330</link>
       <description>&lt;img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/546050/header_292x136.jpg?t=1763674571" /&gt;</description>
-      <guid isPermaLink="false">https://store.steampowered.com/app/1511780</guid>
-      <pubDate>Sun, 27 Dec 2026 03:01:25 +0000</pubDate>
+      <guid isPermaLink="false">https://store.steampowered.com/app/3330</guid>
+      <pubDate>Mon, 28 Dec 2026 03:36:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>Puyo Puyo™Tetris®</title>
+      <link>https://store.steampowered.com/app/1927720</link>
+      <description>&lt;img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/546050/header_292x136.jpg?t=1763674571" /&gt;</description>
+      <guid isPermaLink="false">https://store.steampowered.com/app/1927720</guid>
+      <pubDate>Mon, 28 Dec 2026 03:36:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Room 4: Old Sins</title>
+      <link>https://store.steampowered.com/app/251110</link>
+      <description>&lt;img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1361320/header_292x136.jpg?t=1646758366" /&gt;</description>
+      <guid isPermaLink="false">https://store.steampowered.com/app/251110</guid>
+      <pubDate>Mon, 28 Dec 2026 03:36:05 +0000</pubDate>
     </item>
   </channel>
 </rss>

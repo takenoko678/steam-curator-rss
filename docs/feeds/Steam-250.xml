@@ -7,13 +7,27 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Sat, 26 Dec 2026 03:34:06 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 03:36:09 +0000</lastBuildDate>
     <item>
-      <title>A Place for Hue</title>
-      <link>https://store.steampowered.com/app/5307120</link>
-      <description>&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5307120/49a1683de715c5fe022ab309b38d61457cfd77e2/header_292x136.jpg?t=1797845591" /&gt;</description>
-      <guid isPermaLink="false">https://store.steampowered.com/app/5307120</guid>
-      <pubDate>Sat, 26 Dec 2026 03:34:06 +0000</pubDate>
+      <title>10S FOREVER</title>
+      <link>https://store.steampowered.com/app/3257310</link>
+      <description>&lt;img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3257310/6a35c634abe1a12fb843e89c325663c1164cd28a/header_292x136.jpg?t=1780111248" /&gt;</description>
+      <guid isPermaLink="false">https://store.steampowered.com/app/3257310</guid>
+      <pubDate>Mon, 28 Dec 2026 03:36:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>Lia’s Rolling Club</title>
+      <link>https://store.steampowered.com/app/5475450</link>
+      <description>&lt;img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5475450/e70840a65c825bcf877fb0eefeb93e646c71d5cd/header_292x136.jpg?t=1795415176" /&gt;</description>
+      <guid isPermaLink="false">https://store.steampowered.com/app/5475450</guid>
+      <pubDate>Mon, 28 Dec 2026 03:36:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>Granule</title>
+      <link>https://store.steampowered.com/app/4946440</link>
+      <description>&lt;img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4946440/d4fb44826f084a1a23fa3dd08cb4c46c18583daa/header_292x136.jpg?t=1795045394" /&gt;</description>
+      <guid isPermaLink="false">https://store.steampowered.com/app/4946440</guid>
+      <pubDate>Mon, 28 Dec 2026 03:36:09 +0000</pubDate>
     </item>
   </channel>
 </rss>
